@@ -5,6 +5,7 @@ __pycache__/
 .env.*
 .ipynb_checkpoints/
 *.safetensors
+*.safetensors.part*
 *.pt
 *.pth
 *.npz
